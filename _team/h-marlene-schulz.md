@@ -3,7 +3,7 @@ name: "H. Marlene Schulz"
 title: "Scholarship holder"
 image: "Hanna_Marlene_Schulz.jpg"
 job_category: "researcher"
-email: "marlene.schulz@leuphana.de"
+email: "marlene.schulz@stud.leuphana.de"
 
 layout: team_member
 permalink: /team/:title/
@@ -17,7 +17,7 @@ Previously, I earned a master’s degree in Cultural Studies, during which I foc
 
 ## Research Interests
 
-Philosophy of AI
+### Philosophy of AI
 - Autonomy and Agency
 - Principles of Power
 - Ethics and Epistemology
